@@ -424,4 +424,9 @@ SEED_ROWS: dict[str, list[dict[str, Any]]] = {
             "生效版本": "V0.1", "备注说明": "待执行定期保养"
         },
     ],
+
+    # ========== 供应商协办：授权分派、采收凭据、现场复核（初始为空，由客服在受控入口办理） ==========
+    "coop_assignment": [],
+    "coop_evidence": [],
+    "coop_review": [],
 }

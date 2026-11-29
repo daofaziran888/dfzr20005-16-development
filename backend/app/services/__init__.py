@@ -20,6 +20,11 @@ from app.services.cert_organic import CertOrganicService
 from app.services.shipment_honey import ShipmentHoneyService
 from app.services.customer_fb import CustomerFbService
 from app.services.equip_maint import EquipMaintService
+from app.services.coop_tables import (
+    CoopAssignmentService,
+    CoopEvidenceService,
+    CoopReviewService,
+)
 
 SERVICES: dict[str, BaseModuleService] = {
     "apiary_site": ApiarySiteService(),
@@ -40,6 +45,9 @@ SERVICES: dict[str, BaseModuleService] = {
     "shipment_honey": ShipmentHoneyService(),
     "customer_fb": CustomerFbService(),
     "equip_maint": EquipMaintService(),
+    "coop_assignment": CoopAssignmentService(),
+    "coop_evidence": CoopEvidenceService(),
+    "coop_review": CoopReviewService(),
 }
 
 
